@@ -1,0 +1,5 @@
+{
+  "name": "Tablón de Ideas en Tiempo Real",
+  "description": "Una aplicación de tablón de ideas colaborativo construida con React, Supabase y Tailwind CSS. Los usuarios pueden crear, mover, editar y eliminar notas en tiempo real.",
+  "requestFramePermissions": []
+}
